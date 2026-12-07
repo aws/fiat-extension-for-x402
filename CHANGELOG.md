@@ -7,6 +7,26 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html). The publi
 names exported from `@aws/fiat-extension-for-x402` and its `./agentic-commerce/exact` sub-path;
 removing or renaming any of them, or narrowing a supported range, needs a new major version.
 
+## [1.0.3] - 2026-12-07
+
+No change to the SDK's code: dependency and documentation updates only.
+
+### Changed
+
+- Development dependencies, in the lockfile only: cross-spawn 7.1.2 (fixes
+  [GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m),
+  [GHSA-m6qr-m48x-3xhh](https://github.com/advisories/GHSA-m6qr-m48x-3xhh) and
+  [GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f)); viem 2.58.10, which
+  takes ws 8.23.1 (fixes [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr));
+  and minimatch 11.0.10. None of them is installed with the package, and its dependencies and the
+  supported `@x402/core` range are unchanged (`>=2.23.0 <3`).
+
+### Documentation
+
+- The README describes setting up the integration with an AI coding agent, using the AWS
+  Marketplace Agentic Commerce skill from the Agent Toolkit for AWS, and links the skill's
+  troubleshooting reference from the verification failure reasons.
+
 ## [1.0.2] - 2026-11-18
 
 No change to the SDK's code: dependency and documentation updates only.
@@ -139,6 +159,7 @@ on the stock `@x402/core` resource server and facilitator. Requires Node.js 20.1
 - An error for a JWK that cannot be imported names the key by its `kid` and never includes the
   key's members.
 
+[1.0.3]: https://github.com/aws/fiat-extension-for-x402/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/aws/fiat-extension-for-x402/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/aws/fiat-extension-for-x402/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/aws/fiat-extension-for-x402/releases/tag/v1.0.0
